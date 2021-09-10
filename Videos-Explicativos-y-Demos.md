@@ -7,7 +7,7 @@
 # Corriendo el Cliente Móvil
 
 ## Instalación
-![](https://gfycat.com/arcticadorableanteater)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/15913ac0-8970-467f-b59a-a7d03a5efff7/cliente-movil-run.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210910%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210910T044542Z&X-Amz-Expires=86400&X-Amz-Signature=636acc9a658d672a7807d380b123590ec15f323b82872f6309ba74eee359a638&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22cliente-movil-run.gif%22)
 
 ## Demo
-![](https://gfycat.com/messyunrealistichoatzin)
+![](https://s3.us-west-2.amazonaws.com/secure.notion-static.com/82698a64-824e-482b-8f34-fe36c958fde9/cliente-movil-demo.gif?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAT73L2G45O3KS52Y5%2F20210910%2Fus-west-2%2Fs3%2Faws4_request&X-Amz-Date=20210910T044521Z&X-Amz-Expires=86400&X-Amz-Signature=f8de7e8eec55d8d888634270b86bb01092de79655f7db6b93eb9ae49d27ded73&X-Amz-SignedHeaders=host&response-content-disposition=filename%20%3D%22cliente-movil-demo.gif%22)
